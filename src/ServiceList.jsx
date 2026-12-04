@@ -1,7 +1,7 @@
-import cap from './assets/cap.png'
-import book from './assets/book.png'
-import mic from './assets/mic.png'
-import pen from './assets/pen.png'
+import special from './assets/specialedu.png'
+import learning from './assets/learning.png'
+import speech from './assets/speech.png'
+import writing from './assets/writing.png'
 import hyper from './assets/hyper.png'
 import autism from './assets/autism.png'
 import communication from './assets/communication.png'
@@ -11,19 +11,19 @@ import Card from './Card.jsx'
 const services = [
     {
         Name: "Special Education",
-        Icon: cap
+        Icon: special
     },
     {
         Name: "Learning Disability",
-        Icon: book
+        Icon: learning
     },
     {
         Name: "Speech Impairment",
-        Icon: mic
+        Icon: speech
     },
     {
         Name: "Writing Practice",
-        Icon: pen
+        Icon: writing
     },
     {
         Name: "Hyper Activity",

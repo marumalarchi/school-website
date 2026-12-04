@@ -1,8 +1,8 @@
 function AboutUs(props) {
     return(
-        <div className="about-us">
+        <div className="about-us" id="about">
             <img className="banner" src="/og-image.jpg" alt="Banner" />
-            <div className="about-us-content" id="about">
+            <div className="about-us-content">
                 <button className="section-btn" style={{width: "100px"}}>About Us</button>
                 <h1>About Marumalarchi Special Education Centre</h1>
                 <p>Marumalarchi Special Education Centre is dedicated to supporting 
