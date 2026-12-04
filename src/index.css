@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light;
     --page-bg: #f7fbff;
     --white: #ffffff;
     --text: #14213d;
@@ -482,6 +483,7 @@ img {
 
 .formContainer .form-label {
     margin: 0;
+    color: var(--text);
     font-weight: 700;
 }
 
