@@ -15,8 +15,8 @@ import Footer from './Footer.jsx'
   };
 
   const gallery = {
-    img: "/og-image.jpg"
-  }
+    img: null
+  };
 
   const contactDatas = {
     phone: "7540038692",
@@ -25,7 +25,7 @@ import Footer from './Footer.jsx'
     hours: "10:00 AM – 4:00 PM, Monday to Saturday (closed on Sundays)",
     map: "https://maps.google.com/maps?cid=5221187647877151739&z=18&hl=en&output=embed",
     mapLink: "https://maps.app.goo.gl/UupP8A5MFM8TM8c17"
-  }
+  };
 
 function App() {
 
