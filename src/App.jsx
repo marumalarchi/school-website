@@ -14,9 +14,7 @@ import Footer from './Footer.jsx'
     qualification: "B.Sc., Special B.Ed. (MR)"
   };
 
-  const gallery = {
-    img: null
-  };
+  const gallery = [];
 
   const contactDatas = {
     phone: "7540038692",
@@ -37,7 +35,7 @@ function App() {
       <ServiceList />
       <ApproachList />
       <Why />
-      <Gallery img={gallery.img} />
+      <Gallery img={gallery} />
       <Enquiry phone={contactDatas.phone} />
       <Contact data={contactDatas} />
       <Footer data={contactDatas} />
