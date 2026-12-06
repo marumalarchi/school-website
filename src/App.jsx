@@ -15,7 +15,7 @@ import Footer from './Footer.jsx'
   };
 
   const gallery = {
-    img: null
+    img: "/og-image.jpg"
   }
 
   const contactDatas = {
